@@ -1,0 +1,18 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Order Pending</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Order #<%= orderId %> is pending payment</h1>
+    <p>Total: $<%= total %></p>
+    <p>We are processing your payment. Check this page later for status:</p>
+    <a href="/order/<%= orderId %>">Check Order Status</a>
+    <br><a href="/">Back to shop</a>
+  </div>
+</body>
+</html>
